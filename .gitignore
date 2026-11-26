@@ -1,0 +1,18 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# Secrets
+.env
+# Journaux
+*.log
+
+# Jeu de données UCI et corpus téléchargés automatiquement
+individual+household+electric+power+consumption/
+*.zip
+*.pdf
+corpus.txt
+# Notebook de cours original (non redistribué)
+architecture_transformer.ipynb
